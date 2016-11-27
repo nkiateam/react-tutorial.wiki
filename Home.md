@@ -4,15 +4,15 @@
 
 ### [[2. 개발환경 설정]]
 
-### [[3. Data Transfer (Props, State)]]
+### [[3. Props]]
 
-### [[4. Event]]
+### [[4. State]]
 
-### [[5. Form]]
+### [[5. Event]]
 
-### [[6. Router]]
+### [[6. Form]]
 
-### [[7. router isolation]]
+### [[7. Router]]
 
 ### [[8. flux]]
 
