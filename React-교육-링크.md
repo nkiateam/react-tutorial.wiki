@@ -1,10 +1,10 @@
 ### 1. React.js 강좌 목록
-#### 1.1. [velopert Youtube 강좌](https://www.youtube.com/playlist?list=PL9FpF_z-xR_GMujql3S_XGV2SpdfDBkeC) 
+#### 1.1. [velopert 강좌](https://www.youtube.com/playlist?list=PL9FpF_z-xR_GMujql3S_XGV2SpdfDBkeC) 
     처음 공부하실때 React.js 기초를 배우는데 좋은 Youtube 강좌입니다.
 *[React velopert 강의 자료](http://slides.com/minjunkim-1/deck#/)
 
   
-#### 1.2. [나는프로그래머 웹세미나자료](https://www.youtube.com/watch?v=n8Blhqhcx_w)
+#### 1.2. [React 세미나](https://www.youtube.com/watch?v=n8Blhqhcx_w)
     React.js에 대한 웹세미나 진행했던 녹화 영상입니다. 
 
 #### 1.3. [Angular2 vs React](http://serviceapi.rmcnmv.naver.com/flash/outKeyPlayer.nhn?vid=AF21005C8C167BEA4B5EA26D7F39FD5EFBC1&outKey=V124e1e36bca5003c98025508428f425ce66c2a197176d9421f195508428f425ce66c&controlBarMovable=true&jsCallable=true&skinName=tvcast_white)
