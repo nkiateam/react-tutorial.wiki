@@ -28,6 +28,14 @@
 샘플코드
 ```
 class ShoppingList extends React.Component {
+  componentDidMount() {
+    // javascript code
+  }
+
+  getValue() {
+    // javascript code
+  }
+
   render() {
     return (
       <div className="shopping-list">
