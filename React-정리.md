@@ -24,3 +24,21 @@
 - JSX (디자인과 코드가 혼합 되어 있음)
 
 >JSX 는 JavaScript 의 확장 문법이다. DOM 엘리먼트들을 만들 때 JavaScript 형식으로 작성해야 하는 것을 XML 과 비슷한 형태로 작성할 수 있게 해준다.
+
+샘플코드
+```
+class ShoppingList extends React.Component {
+  render() {
+    return (
+      <div className="shopping-list">
+        <h1>Shopping List for {this.props.name}</h1>
+        <ul>
+          <li>Instagram</li>
+          <li>WhatsApp</li>
+          <li>Oculus</li>
+        </ul>
+      </div>
+    );
+  }
+}
+```
