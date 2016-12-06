@@ -1,4 +1,5 @@
 ## 사상
+- A JAVASCRIPT LIBRARY FOR BUILDING USER INTERFACES
 - Framework가 아닌 **라이브러리**
 - View only Library
 - 재사용성이 높은 컴포넌트 개발 방식 지원
