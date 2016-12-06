@@ -2,9 +2,7 @@
 - A JAVASCRIPT LIBRARY FOR BUILDING USER INTERFACES
 - Framework가 아닌 **라이브러리**
 - 클라이언트 측의 아키턱처를 React 를 중심으로 다른 라이브러리를 조합하여 구성
-- 재사용성이 높은 컴포넌트 개발 방식 지원
-- 높은 자유도로 필요한 라이브러리 선택
-- react 를 중심으로 한 생태계 설명 필요
+![](https://raw.githubusercontent.com/nkiateam/react-tutorial/master/docs/react.png)
 
 ## 장점
 - virtual DOM으로 변경된 부분만 다시 랜더링
