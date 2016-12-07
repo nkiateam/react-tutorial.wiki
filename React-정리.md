@@ -2,7 +2,7 @@
 - A JAVASCRIPT LIBRARY FOR BUILDING USER INTERFACES
 - Framework가 아닌 **라이브러리**
 - 클라이언트 측의 아키텍처를 **React 를 중심으로 다른 라이브러리를 조합**하여 구성
-- 컴포넌트 개발 방법론
+- 컴포넌트 개발 방법
 
 ![](https://raw.githubusercontent.com/nkiateam/react-tutorial/master/docs/react.png)
 
