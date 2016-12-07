@@ -2,7 +2,7 @@
 - A JAVASCRIPT LIBRARY FOR BUILDING USER INTERFACES
 - Framework가 아닌 **라이브러리**
 - 클라이언트 측의 아키텍처를 **React 를 중심으로 다른 라이브러리를 조합**하여 구성
-- 컴포넌트 단위 개발 : React는 **컴포넌트를 만들어주는 틀**을 제공
+- 컴포넌트 단위 개발 : React는 **컴포넌트를 만들어주는 틀**을 제공 (재사용성 지향)
 
 ![](https://raw.githubusercontent.com/nkiateam/react-tutorial/master/docs/react.png)
 
