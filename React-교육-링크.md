@@ -4,6 +4,7 @@
 *[React velopert 강의 자료](http://slides.com/minjunkim-1/deck#/)
 
 #### 1.2. [LearnCode 강좌](https://www.youtube.com/playlist?list=PLoYCgNOIyGABj2GQSlDRjgvXtqfDxKm5b)
+[LearnCode Academy](https://www.youtube.com/user/learncodeacademy) 에서 제공하는 Youtube 강좌입니다.
 
 #### 1.3. [React 세미나](https://www.youtube.com/watch?v=n8Blhqhcx_w)
     React.js에 대한 웹세미나 진행했던 녹화 영상입니다. 
